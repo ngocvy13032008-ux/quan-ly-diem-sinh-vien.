@@ -1,6 +1,5 @@
 import streamlit as st
 import pandas as pd
-import matplotlib.pyplot as plt
 
 # CẤU HÌNH TRANG WEB
 st.set_page_config(
@@ -100,16 +99,13 @@ st.write("**Xếp loại:**", sinh_vien["Xep_loai"])
 # BIỂU ĐỒ
 st.subheader("4. Biểu đồ điểm tổng kết")
 
-fig, ax = plt.subplots(figsize=(10, 5))
-
-ax.barh(df["Ho_ten"], df["Tong_ket"])
-ax.set_xlabel("Điểm tổng kết")
-ax.set_ylabel("Họ tên sinh viên")
-ax.set_title("Điểm tổng kết của 10 sinh viên")
-ax.set_xlim(0, 10)
-ax.grid(axis="x", linestyle="--", alpha=0.5)
-
-st.pyplot(fig)
+st.bar_chart(
+    df,
+    x="Ho_ten",
+    y="Tong_ket",
+    x_label="Họ tên sinh viên",
+    y_label="Điểm tổng kết"
+)
 
 # THÔNG TIN NGƯỜI TẠO
 st.markdown("---")
