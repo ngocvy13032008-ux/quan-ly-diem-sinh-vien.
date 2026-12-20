@@ -109,4 +109,4 @@ st.bar_chart(
 
 # THÔNG TIN NGƯỜI TẠO
 st.markdown("---")
-st.caption("Người thực hiện: [HUỲNH PHẠM NGỌC VỸ] - MSSV: []")
+st.caption("Người thực hiện: [HUỲNH PHẠM NGỌC VỸ] - MSSV: [051208007890]")
